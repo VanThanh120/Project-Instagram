@@ -1,0 +1,38 @@
+@media (max-width: 1025px) {
+
+    #insta-login{
+        height:100%;
+    }
+
+    .view-insta-login{
+        display: block;
+    }
+
+    .view-instagram-introduce{
+       padding-left: 0;
+       padding-right: 0;
+       width: 100%;
+    }
+
+    .title-introduce-instagarm{
+        display: none;
+    }
+
+   .view-logo{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    width: 100%;
+    border-bottom: 1px solid  #D0D3D6 ;
+    padding-bottom: 20px;
+     
+   }
+    .view-login-instagram{
+        height: 100%;
+        border-left:none;
+    }
+    .view-element-insagram{
+        width: 100%;
+    }
+
+}

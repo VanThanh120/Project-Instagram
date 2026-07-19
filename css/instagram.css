@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+#insta-login {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.view-insta-login {
+    display: grid;
+    grid-template-columns: 70% 30%;
+}
+
+.view-instagram-introduce {
+    padding: 25px;
+}
+
+.view-text-introduce-instagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-introduce-instagram {
+    max-width: 700px;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.text-introduce-1 {
+    color: #111112;
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 70px;
+    text-align: center;
+}
+
+.text-introduce-2 {
+    color: #D24294;
+    font-size: 50px;
+    line-height: 70px;
+    text-align: center;
+}
+
+.view-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    width: 866px;
+    height: 578px;
+}
+
+.view-login-instagram {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-left: 2px solid #D0D3D6;
+    padding: 0 53px;
+    /* height: 100vh; */
+}
+
+.title-login {
+    font-size: 17px;
+    font-weight: 600px;
+    color: #111112;
+}
+
+.input-login {
+    background-color: transparent;
+    border: 1px solid #D0D3D6;
+    padding: 20px 16px;
+    border-radius: 16px;
+    margin-bottom: 10px;
+}
+
+.input-login::placeholder {
+    color: #666A72;
+}
+
+.login-button {
+    background: #0064E0;
+    border: none;
+    color: #f2f4f6;
+    border-radius: 30px;
+    padding: 10px 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+.forgot-password-button {
+    background-color: transparent;
+    border: none;
+    border-radius: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    padding: 10px 16px;
+    color: #111112;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.forgot-password-button:hover {
+    background-color: #EBEDF0;
+}
+
+.log-in-with-facebook-button {
+    background-color: transparent;
+    border: 1px solid #D0D3D6;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 10px 16px;
+    margin-top: 30px;
+    color: #111112;
+    font-weight: 600;
+    font-size: 15px;
+
+}
+
+.log-in-with-facebook-button:hover {
+    background-color: #EBEDF0;
+}
+
+.create-new-account-button {
+    background-color: transparent;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 10px 16px;
+    margin-top: 5px;
+    border: 1px solid #0457CB;
+    color: #0457CB;
+    font-weight: 600;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.create-new-account-button:hover {
+    background-color: #EBEDF0;
+    border: 1px solid #77A7FF;
+}
+

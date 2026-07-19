@@ -1,0 +1,14 @@
+.footer .list-menu-footer {
+    border-top: 2px solid #D0D3D6;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    gap: 20px;
+    padding: 16px 16px;
+    margin-bottom: 38px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #737373;
+    font-size: 12px;
+}

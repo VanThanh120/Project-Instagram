@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#create-account {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+
+.title-start {
+    color: #111112;
+    font-size: 24px;
+}
+
+.title-intro-create {
+    color: #111112;
+    font-size: 15px;
+}
+
+.text-input-field {
+    color: #111112;
+    font-size: 17px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.input-field {
+    background-color: transparent;
+    border: 1px solid #D0D3D6;
+    padding: 20px 16px;
+    border-radius: 16px;
+    margin-bottom: 10px;
+}
+
+.day-month-year {
+    display: flex;
+    margin-top: 5px;
+    gap: 10px;
+}
+
+/*select dropdown 
+
+/* Container chứa cả 3 ô chọn đứng cạnh nhau */
+.day-month-year {
+    display: flex;
+    gap: 12px;
+    /* Khoảng cách giữa các ô */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Ẩn các thẻ select mặc định của bạn */
+.day-month-year select.dropdown {
+    display: none;
+}
+
+/* Khung bọc cho dropdown custom */
+.custom-select-wrapper {
+    position: relative;
+    width: 100%;
+    /* Độ rộng cho mỗi ô */
+    user-select: none;
+}
+
+.custom-select {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ô hiển thị chính (Bo góc và viền đen mảnh giống ảnh) */
+.select-trigger {
+    background-color: #ffffff;
+    border: 1px solid #D0D3D6;
+    padding: 14px 20px;
+    cursor: pointer;
+    border-radius: 16px;
+    /* Bo góc tròn lớn */
+    font-size: 15px;
+    color: #3c4043;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Mũi tên đi xuống */
+.select-trigger::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #1a1a1a;
+    border-bottom: 2px solid #1a1a1a;
+    transform: rotate(45deg);
+    margin-top: -4px;
+    transition: transform 0.2s ease;
+}
+
+/* Xoay ngược mũi tên khi mở menu */
+.custom-select.open .select-trigger::after {
+    transform: rotate(-135deg);
+    margin-top: 2px;
+}
+
+/* Danh sách tùy chọn (Đổ bóng mượt và độc lập từng ô) */
+.custom-options {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border-radius: 16px;
+    /* Bo góc khối danh sách */
+    display: none;
+    z-index: 99;
+    max-height: 260px;
+    overflow-y: auto;
+    padding: 6px 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12), 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.custom-select.open .custom-options {
+    display: block;
+}
+
+/* Các dòng lựa chọn bên trong */
+.custom-option {
+    padding: 12px 20px;
+    font-size: 15px;
+    color: #202124;
+    cursor: pointer;
+}
+
+.custom-option:hover {
+    background-color: #f1f3f4;
+}
+
+.custom-option.selected {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+    font-weight: 500;
+}
+
+/* Thanh cuộn nhỏ gọn */
+.custom-options::-webkit-scrollbar {
+    width: 6px;
+}
+
+.custom-options::-webkit-scrollbar-thumb {
+    background-color: #dadce0;
+    border-radius: 4px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.button-submit{
+      background: #0064E0;
+    border: none;
+    color: #f2f4f6;
+    border-radius: 30px;
+    padding: 10px 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.button-account{
+   background-color: transparent;
+    border: 1px solid #D0D3D6;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 10px 16px;
+    margin-top: 10px;
+    color: #111112;
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 561px) {
+    #create-account {
+        max-width: 100%;
+        padding: 15px;
+    }
+}
