@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fafafa;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 240px 1fr 320px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Sidebar */
+
+.sidebar {
+
+    height: 100vh;
+
+    border-right: 1px solid #ddd;
+
+    padding: 25px;
+
+    position: sticky;
+
+    top: 0;
+}
+
+.logo {
+
+    font-size: 35px;
+
+    margin-bottom: 40px;
+}
+
+.sidebar ul {
+
+    list-style: none;
+}
+
+.sidebar li {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 28px 0;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+.sidebar img {
+
+    width: 28px;
+
+    height: 28px;
+
+    border-radius: 50%;
+}
+
+/* Feed */
+
+.feed {
+
+    width: 630px;
+
+    margin: auto;
+
+    padding-top: 30px;
+}
+
+.stories {
+
+    display: flex;
+
+    gap: 20px;
+
+    overflow: auto;
+
+    margin-bottom: 30px;
+}
+
+.story {
+
+    text-align: left;
+}
+
+.story img {
+
+    width: 70px;
+
+    height: 70px;
+
+    border-radius: 50%;
+
+    border: 3px solid hotpink;
+
+    padding: 2px;
+}
+
+.story span {
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-size: 13px;
+}
+
+/* Post */
+
+.post {
+
+    background: #fff;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.post-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px;
+}
+
+.user {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.user img {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+}
+
+.post-img {
+
+    width: 100%;
+
+    display: block;
+}
+
+.action {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 15px;
+
+    font-size: 24px;
+}
+
+.action i {
+
+    margin-right: 15px;
+
+    cursor: pointer;
+}
+
+.likes {
+
+    padding: 0 15px;
+
+    font-weight: bold;
+}
+
+.caption {
+
+    padding: 12px 15px 20px;
+}
+
+/* Right */
+
+.right {
+
+    padding: 30px;
+}
+
+.profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.profile img {
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+}
+
+.suggest {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin: 18px 0;
+}
+
+.suggest img {
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 50%;
+}
+
+.suggest button {
+
+    background: none;
+
+    border: none;
+
+    color: #0095f6;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
