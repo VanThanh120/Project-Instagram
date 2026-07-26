@@ -147,3 +147,18 @@
     border: 1px solid #77A7FF;
 }
 
+.error-message {
+    display: block;
+    color: #ed4956;
+    font-size: 12px;
+    margin: 5px 0 10px;
+}
+
+.input-error {
+    border: 1px solid #ed4956;
+    outline: none;
+}
+
+.input-success {
+    border: 1px solid #2ecc71;
+}
