@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../css/instagram.css">
     <link rel="stylesheet" href="../css/responsive2.css">
     <link rel="stylesheet" href="../css/footer.css">
+   
 </head>
 
 <body>
@@ -33,12 +34,12 @@
             </div>
             <div class="view-login-instagram">
                 <p class="title-login">Log into Instagram</p><br>
-                <input class="input-login" type="email" placeholder="Mobile number, username or email"><br>
-                <input class="input-login" type="password" placeholder="Password"><br>
-                <button class="login-button" type="submit">Log in</button><br>
-                <button class="forgot-password-button" onclick="">Forgot password?</button><br>
-                <button class="log-in-with-facebook-button" onclick="">Log in with Facebook</button><br>
-                <button class="create-new-account-button" onclick="">Create new account</button><br>
+                <input id="email" class="input-login" type="email" placeholder="Mobile number, username or email"><br>
+                <input id="password"class="input-login" type="password" placeholder="Password"><br>
+                <button id="btn-login" class="login-button" type="button">Log in</button><br>
+                <button class="forgot-password-button" onclick="window.location.href='forgot-password.html'">Forgot password?</button><br>
+                <button class="log-in-with-facebook-button" onclick="window.location.href='create-account.html'">Log in with Facebook</button><br>
+                <button class="create-new-account-button" onclick="window.location.href='create-account.html'">Create new account</button><br>
             </div>
         </div>
         <div class="footer">
@@ -63,6 +64,7 @@
 
         </div>
     </div>
+     <script src="../scripts/login.js"></script>
 </body>
 
 </html>
